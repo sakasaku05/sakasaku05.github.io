@@ -1,809 +1,2418 @@
 <!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Saka Katalis Nusantara | Creative Agency & Digital Content Production</title>
-    <link rel="icon" type="image/png" href="logo.png">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PT Saka Katalis Nusantara — Minima Production | Website B2B, Iklan &amp; Konten Kreatif Surabaya</title>
+  <meta
+    name="description"
+    content="Partner digital B2B berbasis di Surabaya. Pembuatan website profesional dengan skema free preview, manajemen Meta Ads &amp; Google Ads, serta produksi konten kreatif oleh Minima Production."
+  />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0A0D14" />
+  <link rel="canonical" href="https://sakakatalisnusantara.pages.dev/" />
 
-    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- Open Graph (WhatsApp, LinkedIn, Instagram/Facebook) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:site_name" content="PT Saka Katalis Nusantara — Minima Production" />
+  <meta property="og:title" content="PT Saka Katalis Nusantara — Akselerasi Digital B2B &amp; Minima Production" />
+  <meta
+    property="og:description"
+    content="Pembuatan website B2B siap konversi (free preview sebelum publish), manajemen Meta &amp; Google Ads, serta konten kreatif untuk importir, distributor, dan UMKM di Indonesia."
+  />
+  <meta property="og:url" content="https://sakakatalisnusantara.pages.dev/" />
+  <!-- EDIT MANUAL: Ganti og-cover.jpg jika Anda sudah menyiapkan gambar preview 1200x630 -->
+  <meta property="og:image" content="https://sakakatalisnusantara.pages.dev/logo.png" />
+  <meta property="og:image:alt" content="Logo PT Saka Katalis Nusantara — Minima Production" />
 
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        display: ['Plus Jakarta Sans', 'sans-serif'],
-                    },
-                    colors: {
-                        obsidian: '#0A0D14',
-                        charcoal: '#141923',
-                        slateborder: '#242B38',
-                    }
-                }
-            }
-        }
-    </script>
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PT Saka Katalis Nusantara — Minima Production Surabaya" />
+  <meta
+    name="twitter:description"
+    content="Website B2B profesional, Meta Ads &amp; Google Ads, serta konten kreatif. Tahun 1 Rp6.500.000 (sebelum PPN) dengan skema free preview sebelum publish."
+  />
+  <meta name="twitter:image" content="https://sakakatalisnusantara.pages.dev/logo.png" />
 
-    <!-- Custom CSS untuk Animasi Halus & Editorial Styling ala Apple -->
-    <style>
-        :root {
-            --apple-ease: cubic-bezier(0.22, 1, 0.36, 1);
-        }
+  <!-- Favicon (Tarik logo.png dari repo; fallback SVG inline jika belum tersedia) -->
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link
+    rel="alternate icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0D14'/%3E%3Cpolygon points='32,12 49,22 49,42 32,52 15,42 15,22' fill='none' stroke='%23F59E0B' stroke-width='3.5'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23FFFFFF'/%3E%3C/svg%3E"
+  />
 
-        body {
-            background-color: #FAFAFA;
-            color: #0A0D14;
-            overflow-x: hidden;
-        }
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
 
-        /* 1. Progress Bar Scroll Tipis di Bawah Navbar */
-        #scroll-progress {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            height: 2px;
-            width: 0%;
-            background: linear-gradient(90deg, #D97706, #FBBF24);
-            transition: width 0.08s linear;
-        }
+  <style>
+    :root {
+      --bg-white: #FFFFFF;
+      --bg-off: #FAFAFA;
+      --bg-subtle: #F3F4F6;
+      --obsidian: #0A0D14;
+      --obsidian-soft: #141925;
+      --obsidian-line: rgba(255, 255, 255, 0.12);
+      --text-main: #0A0D14;
+      --text-muted: #4B5563;
+      --text-light: #6B7280;
+      --border: #E5E7EB;
+      --border-strong: #D1D5DB;
+      --amber: #D97706;
+      --amber-bright: #F59E0B;
+      --amber-soft: #FEF3C7;
+      --amber-tint: rgba(245, 158, 11, 0.10);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-xs: 0 1px 2px rgba(10, 13, 20, 0.04);
+      --shadow-sm: 0 6px 20px rgba(10, 13, 20, 0.06);
+      --shadow-md: 0 18px 40px -16px rgba(10, 13, 20, 0.14);
+      --shadow-dark: 0 24px 60px -20px rgba(10, 13, 20, 0.38);
+      --container: 1180px;
+    }
 
-        /* 2. Apple-Style Masked Word Reveal */
-        .word-mask {
-            display: inline-block;
-            overflow: hidden;
-            vertical-align: bottom;
-            padding-bottom: 0.1em;
-            margin-bottom: -0.1em;
-        }
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
 
-        .word-inner {
-            display: inline-block;
-            transform: translateY(115%);
-            opacity: 0;
-            transition: transform 0.9s var(--apple-ease), opacity 0.65s ease;
-            will-change: transform, opacity;
-        }
+    html {
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
 
-        .word-inner.revealed {
-            transform: translateY(0%);
-            opacity: 1;
-        }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-white);
+      color: var(--text-main);
+      line-height: 1.65;
+      overflow-x: clip;
+    }
 
-        /* 3. Scroll-Linked Reveal & Elevation (Apple Product Card Feel) */
-        .reveal {
-            opacity: 0;
-            transform: translateY(36px) scale(0.97);
-            transition:
-                opacity 0.9s var(--apple-ease),
-                transform 1s var(--apple-ease);
-            will-change: transform, opacity;
-        }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+      margin: 0;
+    }
 
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0) scale(1);
-        }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-        .reveal-delay-1 { transition-delay: 0.08s; }
-        .reveal-delay-2 { transition-delay: 0.16s; }
-        .reveal-delay-3 { transition-delay: 0.24s; }
+    img {
+      max-width: 100%;
+      display: block;
+    }
 
-        /* 4. Siluet Pola Cincin Benzena Heksagonal dengan Parallax Layer */
-        .editorial-grid-bg {
-            background-color: #FAFAFA;
-            position: relative;
-        }
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
 
-        .benzene-parallax-layer {
-            position: absolute;
-            inset: -60px 0 -60px 0;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='208' viewBox='0 0 120 208'%3E%3Cg fill='none' stroke='%230A0D14' stroke-opacity='0.065' stroke-width='1.2'%3E%3Cpath d='M60 0 L120 34.64 L120 103.92 L60 138.56 L0 103.92 L0 34.64 Z'/%3E%3Cpath d='M60 138.56 L60 208'/%3E%3Cpath d='M0 103.92 L0 173.2 L60 207.84 L120 173.2 L120 103.92'/%3E%3Cline x1='60' y1='11' x2='110' y2='40' stroke='%23D97706' stroke-opacity='0.18' stroke-width='1.4'/%3E%3Cline x1='110' y1='98' x2='60' y2='127' stroke-opacity='0.08'/%3E%3Cline x1='10' y1='98' x2='10' y2='40' stroke-opacity='0.08'/%3E%3Cline x1='10' y1='167' x2='60' y2='196' stroke='%23D97706' stroke-opacity='0.16' stroke-width='1.4'/%3E%3C/g%3E%3C/svg%3E");
-            background-size: 120px 208px;
-            pointer-events: none;
-            will-change: transform;
-        }
+    /* ========================
+       NAVBAR (Glassmorphism)
+       ======================== */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.82);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(229, 231, 235, 0.8);
+      transition: background 0.25s ease, box-shadow 0.25s ease;
+    }
 
-        /* 5. Apple Interactive Card 3D Tilt */
-        .apple-card {
-            transform-style: preserve-3d;
-            transition: transform 0.5s var(--apple-ease), box-shadow 0.5s var(--apple-ease), background-color 0.4s ease, border-color 0.4s ease;
-            will-change: transform;
-        }
+    .navbar.scrolled {
+      background: rgba(255, 255, 255, 0.94);
+      box-shadow: 0 8px 28px -18px rgba(10, 13, 20, 0.18);
+    }
 
-        .apple-card:hover {
-            box-shadow: 0 24px 50px -12px rgba(10, 13, 20, 0.12);
-        }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 20px;
+    }
 
-        /* 6. Magnetic CTA Button Feel */
-        .magnetic-btn {
-            transition: transform 0.35s var(--apple-ease), background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
-            will-change: transform;
-        }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
 
-        /* Transisi kartu portofolio */
-        .portfolio-item {
-            transition: opacity 0.4s var(--apple-ease), transform 0.5s var(--apple-ease), box-shadow 0.4s var(--apple-ease);
-        }
-    </style>
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: #FFFFFF;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      flex-shrink: 0;
+      padding: 3px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-xs);
+    }
+
+    .brand-mark img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .brand-mark.is-fallback {
+      background: var(--obsidian);
+      padding: 0;
+      border-color: rgba(217, 119, 6, 0.25);
+    }
+
+    .brand-mark .brand-fallback {
+      display: none;
+      width: 24px;
+      height: 24px;
+    }
+
+    .brand-mark.is-fallback .brand-fallback {
+      display: block;
+    }
+
+    .brand-mark.is-fallback img {
+      display: none;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-name {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 0.92rem;
+      letter-spacing: 0.04em;
+      color: var(--obsidian);
+      white-space: nowrap;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--amber);
+      letter-spacing: 0.03em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .nav-links a {
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--obsidian);
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: var(--amber);
+      transition: width 0.22s ease;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 12px 20px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: translateY(0) scale(0.98);
+    }
+
+    .btn-obsidian {
+      background: var(--obsidian);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px -10px rgba(10, 13, 20, 0.5);
+    }
+
+    .btn-obsidian:hover {
+      background: #1A2130;
+      transform: translateY(-1px);
+      box-shadow: 0 12px 26px -10px rgba(10, 13, 20, 0.55);
+    }
+
+    .btn-outline {
+      background: var(--bg-white);
+      color: var(--obsidian);
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-xs);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--obsidian);
+      background: var(--bg-off);
+      transform: translateY(-1px);
+    }
+
+    .btn-amber {
+      background: var(--amber-bright);
+      color: var(--obsidian);
+      box-shadow: 0 10px 24px -12px rgba(217, 119, 6, 0.6);
+    }
+
+    .btn-amber:hover {
+      background: #FBBF24;
+      transform: translateY(-1px);
+    }
+
+    .btn-sm {
+      padding: 9px 16px;
+      font-size: 0.82rem;
+    }
+
+    .btn-lg {
+      padding: 14px 26px;
+      font-size: 0.94rem;
+    }
+
+    .mobile-toggle {
+      display: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-white);
+      color: var(--obsidian);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .mobile-menu {
+      display: none;
+      border-top: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.98);
+      padding: 16px 24px 22px;
+    }
+
+    .mobile-menu.open {
+      display: block;
+    }
+
+    .mobile-menu a {
+      display: block;
+      padding: 11px 0;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--obsidian);
+      border-bottom: 1px solid var(--bg-subtle);
+    }
+
+    .mobile-menu a:last-child {
+      border-bottom: 0;
+      margin-top: 12px;
+    }
+
+    /* ========================
+       HERO (Benzene Pattern + Scroll Depth)
+       ======================== */
+    .hero {
+      position: relative;
+      padding: 92px 0 88px;
+      background-color: var(--bg-white);
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* Latar pola heksagonal cincin benzena kimia tipis */
+    .hero-benzene {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='104' viewBox='0 0 120 104'%3E%3Cg fill='none' stroke='%230A0D14' stroke-opacity='0.075' stroke-width='1'%3E%3Cpolygon points='30,2 56,17 56,47 30,62 4,47 4,17'/%3E%3Ccircle cx='30' cy='32' r='16' stroke='%23D97706' stroke-opacity='0.14' stroke-dasharray='6 4'/%3E%3Cpolygon points='90,2 116,17 116,47 90,62 64,47 64,17'/%3E%3Cpolygon points='60,54 86,69 86,99 60,114 34,99 34,69'/%3E%3Ccircle cx='60' cy='84' r='16' stroke='%230A0D14' stroke-opacity='0.06'/%3E%3Cline x1='30' y1='-18' x2='30' y2='2'/%3E%3Cline x1='90' y1='-18' x2='90' y2='2'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 120px 104px;
+      will-change: transform;
+    }
+
+    /* Vignette putih lembut di sekeliling hero */
+    .hero-vignette {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 68% 62% at 50% 42%, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.72) 55%, rgba(255, 255, 255, 0.98) 100%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0) 20%, rgba(250, 250, 250, 0.98) 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 820px;
+      margin: 0 auto;
+      text-align: center;
+      will-change: transform, opacity;
+    }
+
+    .editorial-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-xs);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--obsidian);
+      margin-bottom: 24px;
+    }
+
+    .editorial-badge .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--amber-bright);
+      box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.18);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 5.2vw, 3.85rem);
+      font-weight: 800;
+      color: var(--obsidian);
+      letter-spacing: -0.04em;
+      line-height: 1.07;
+      margin-bottom: 22px;
+    }
+
+    .amber-underline {
+      position: relative;
+      display: inline-block;
+      z-index: 1;
+    }
+
+    .amber-underline::after {
+      content: "";
+      position: absolute;
+      left: -2px;
+      right: -2px;
+      bottom: 0.08em;
+      height: 0.22em;
+      background: linear-gradient(90deg, rgba(245, 158, 11, 0.45), rgba(217, 119, 6, 0.35));
+      border-radius: 4px;
+      z-index: -1;
+    }
+
+    .hero-sub {
+      font-size: clamp(1rem, 1.8vw, 1.15rem);
+      color: var(--text-muted);
+      max-width: 650px;
+      margin: 0 auto 34px;
+      line-height: 1.7;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 44px;
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      max-width: 720px;
+      margin: 0 auto;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .hero-metric {
+      background: rgba(255, 255, 255, 0.92);
+      padding: 18px 16px;
+      text-align: center;
+    }
+
+    .hero-metric strong {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--obsidian);
+      letter-spacing: -0.02em;
+    }
+
+    .hero-metric span {
+      font-size: 0.78rem;
+      color: var(--text-light);
+      font-weight: 500;
+    }
+
+    /* ========================
+       SECTIONS BASE
+       ======================== */
+    section {
+      padding: 88px 0;
+    }
+
+    .section-off {
+      background-color: var(--bg-off);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 48px;
+    }
+
+    .section-header.center {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--amber);
+      margin-bottom: 12px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.75rem, 3.2vw, 2.45rem);
+      font-weight: 800;
+      color: var(--obsidian);
+      margin-bottom: 14px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1rem;
+      margin: 0;
+    }
+
+    /* Fade-up Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ========================
+       PAIN POINTS (B2B Fit)
+       ======================== */
+    .problem-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .problem-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .problem-index {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--amber-tint);
+      color: var(--amber);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 0.82rem;
+      margin-bottom: 16px;
+    }
+
+    .problem-card h3 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--obsidian);
+    }
+
+    .problem-card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .target-strip {
+      margin-top: 28px;
+      padding: 18px 22px;
+      border-radius: var(--radius-md);
+      background: var(--obsidian);
+      color: #FFFFFF;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .target-strip-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--amber-bright);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .target-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .target-pill {
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #F3F4F6;
+    }
+
+    /* ========================
+       SERVICES (3D Tilt Cards)
+       ======================== */
+    .tilt-card {
+      transform-style: preserve-3d;
+      transition: transform 0.18s ease-out, box-shadow 0.25s ease, border-color 0.25s ease;
+      will-change: transform;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      position: relative;
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .service-card:hover {
+      border-color: rgba(217, 119, 6, 0.45);
+      box-shadow: var(--shadow-md);
+    }
+
+    .service-card.featured {
+      background: var(--obsidian);
+      color: #FFFFFF;
+      border-color: #1F2937;
+      box-shadow: var(--shadow-dark);
+    }
+
+    .service-card.featured:hover {
+      border-color: rgba(245, 158, 11, 0.55);
+    }
+
+    .service-tag {
+      display: inline-flex;
+      align-items: center;
+      align-self: flex-start;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    .service-card.featured .service-tag {
+      background: rgba(245, 158, 11, 0.16);
+      color: var(--amber-bright);
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: var(--amber-tint);
+      color: var(--amber);
+      margin-bottom: 18px;
+    }
+
+    .service-card.featured .service-icon {
+      background: rgba(245, 158, 11, 0.18);
+      color: var(--amber-bright);
+    }
+
+    .service-card h3 {
+      font-size: 1.28rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      margin: 0 0 22px;
+      font-size: 0.93rem;
+      color: var(--text-muted);
+    }
+
+    .service-card.featured p {
+      color: #D1D5DB;
+    }
+
+    .check-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      font-size: 0.89rem;
+    }
+
+    .check-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      color: var(--text-main);
+    }
+
+    .service-card.featured .check-list li {
+      color: #F3F4F6;
+    }
+
+    .check-icon {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      margin-top: 2px;
+      color: var(--amber);
+    }
+
+    .service-card.featured .check-icon {
+      color: var(--amber-bright);
+    }
+
+    .service-foot {
+      margin-top: auto;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-light);
+    }
+
+    .service-card.featured .service-foot {
+      border-top-color: var(--obsidian-line);
+      color: #9CA3AF;
+    }
+
+    /* ========================
+       PORTFOLIO & FILTER TABS
+       ======================== */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+
+    .filter-btn {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 9px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-white);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--obsidian);
+      color: var(--obsidian);
+    }
+
+    .filter-btn.active {
+      background: var(--obsidian);
+      border-color: var(--obsidian);
+      color: #FFFFFF;
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .portfolio-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .portfolio-card.is-hidden {
+      display: none;
+    }
+
+    .portfolio-thumb {
+      position: relative;
+      height: 196px;
+      background: linear-gradient(135deg, #0A0D14 0%, #1C2333 100%);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+
+    .portfolio-thumb::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(circle at 85% 20%, rgba(245, 158, 11, 0.25), transparent 52%);
+      pointer-events: none;
+    }
+
+    .portfolio-thumb.light {
+      background: linear-gradient(135deg, #F9FAFB 0%, #EEF0F3 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .portfolio-thumb.light::before {
+      background-image: radial-gradient(circle at 85% 20%, rgba(217, 119, 6, 0.16), transparent 55%);
+    }
+
+    .portfolio-thumb img.thumb-photo {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.92;
+    }
+
+    .thumb-chip {
+      position: relative;
+      z-index: 1;
+      align-self: flex-start;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.12);
+      color: #FCD34D;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(8px);
+    }
+
+    .portfolio-thumb.light .thumb-chip {
+      background: var(--bg-white);
+      color: var(--amber);
+      border-color: var(--border);
+    }
+
+    .thumb-mockup-label {
+      position: relative;
+      z-index: 1;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.12rem;
+      color: #FFFFFF;
+      letter-spacing: -0.02em;
+    }
+
+    .thumb-mockup-label small {
+      display: block;
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+      font-size: 0.76rem;
+      color: #D1D5DB;
+      margin-top: 3px;
+    }
+
+    .portfolio-thumb.light .thumb-mockup-label {
+      color: var(--obsidian);
+    }
+
+    .portfolio-thumb.light .thumb-mockup-label small {
+      color: var(--text-light);
+    }
+
+    .portfolio-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .portfolio-body h3 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: var(--obsidian);
+    }
+
+    .portfolio-body p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin: 0 0 18px;
+      flex: 1;
+    }
+
+    .portfolio-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--obsidian);
+      transition: color 0.2s ease, gap 0.2s ease;
+    }
+
+    .portfolio-link:hover {
+      color: var(--amber);
+      gap: 9px;
+    }
+
+    .portfolio-note {
+      margin-top: 18px;
+      font-size: 0.82rem;
+      color: var(--text-light);
+    }
+
+    /* ========================
+       PROCESS (Free Preview Flow)
+       ======================== */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .process-step {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px 22px;
+      position: relative;
+    }
+
+    .step-num {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--amber);
+      letter-spacing: 0.1em;
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .process-step h3 {
+      font-size: 1.02rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: var(--obsidian);
+    }
+
+    .process-step p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* ========================
+       PRICING (Transparent B2B)
+       ======================== */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .price-card {
+      border-radius: var(--radius-lg);
+      padding: 36px 32px;
+      border: 1px solid var(--border);
+      background: var(--bg-white);
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .price-card.primary {
+      background: var(--obsidian);
+      color: #FFFFFF;
+      border-color: #1F2937;
+      box-shadow: var(--shadow-dark);
+      position: relative;
+    }
+
+    .price-badge {
+      display: inline-flex;
+      align-self: flex-start;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: rgba(245, 158, 11, 0.18);
+      color: var(--amber-bright);
+      margin-bottom: 18px;
+    }
+
+    .price-card:not(.primary) .price-badge {
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+    }
+
+    .price-title {
+      font-size: 1.3rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .price-desc {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0 0 22px;
+    }
+
+    .price-card.primary .price-desc {
+      color: #D1D5DB;
+    }
+
+    .price-amount {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .price-amount .value {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(2rem, 3.6vw, 2.75rem);
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1;
+    }
+
+    .price-amount .unit {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-light);
+    }
+
+    .price-card.primary .price-amount .unit {
+      color: #9CA3AF;
+    }
+
+    .price-tax-note {
+      font-size: 0.8rem;
+      color: var(--amber);
+      font-weight: 600;
+      margin-bottom: 24px;
+    }
+
+    .price-card.primary .price-tax-note {
+      color: #FCD34D;
+    }
+
+    .price-card .check-list {
+      margin-bottom: 28px;
+    }
+
+    .price-card.primary .check-list li {
+      color: #F3F4F6;
+    }
+
+    .price-card.primary .check-icon {
+      color: var(--amber-bright);
+    }
+
+    .price-footer {
+      margin-top: auto;
+    }
+
+    .payment-bar {
+      margin-top: 24px;
+      padding: 20px 26px;
+      border-radius: var(--radius-md);
+      background: var(--bg-off);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .payment-label {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--obsidian);
+    }
+
+    .payment-label span {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--text-light);
+    }
+
+    .payment-methods {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .pay-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 14px;
+      border-radius: 9px;
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--obsidian);
+    }
+
+    .pay-chip svg {
+      color: var(--amber);
+      flex-shrink: 0;
+    }
+
+    /* ========================
+       CREDIBILITY & LEGALITY
+       ======================== */
+    .cred-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .cred-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .nib-badge {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 18px;
+      border-radius: var(--radius-md);
+      background: var(--bg-off);
+      border: 1px dashed var(--border-strong);
+      margin: 20px 0;
+    }
+
+    .nib-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: var(--obsidian);
+      color: var(--amber-bright);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .nib-text small {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--amber);
+    }
+
+    .nib-text strong {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.96rem;
+      color: var(--obsidian);
+    }
+
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 8px;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg-off);
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .contact-row:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-white);
+    }
+
+    .contact-info small {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-light);
+    }
+
+    .contact-info a,
+    .contact-info span {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: var(--obsidian);
+      word-break: break-word;
+    }
+
+    .contact-info a:hover {
+      color: var(--amber);
+    }
+
+    .copy-btn {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-white);
+      color: var(--obsidian);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .copy-btn:hover {
+      background: var(--obsidian);
+      color: #FFFFFF;
+      border-color: var(--obsidian);
+    }
+
+    /* ========================
+       FINAL CTA
+       ======================== */
+    .final-cta {
+      padding: 72px 0 88px;
+    }
+
+    .cta-box {
+      position: relative;
+      overflow: hidden;
+      border-radius: 28px;
+      background: var(--obsidian);
+      color: #FFFFFF;
+      padding: 58px 44px;
+      text-align: center;
+      box-shadow: var(--shadow-dark);
+    }
+
+    .cta-box::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(circle at 50% 0%, rgba(245, 158, 11, 0.22), transparent 58%);
+      pointer-events: none;
+    }
+
+    .cta-box > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .cta-box h2 {
+      font-size: clamp(1.75rem, 3.6vw, 2.55rem);
+      font-weight: 800;
+      max-width: 680px;
+      margin: 0 auto 14px;
+    }
+
+    .cta-box p {
+      color: #D1D5DB;
+      max-width: 580px;
+      margin: 0 auto 30px;
+      font-size: 1rem;
+    }
+
+    .cta-box .hero-cta-group {
+      margin-bottom: 0;
+    }
+
+    .btn-ghost-dark {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #FFFFFF;
+    }
+
+    .btn-ghost-dark:hover {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: rgba(255, 255, 255, 0.35);
+      transform: translateY(-1px);
+    }
+
+    /* ========================
+       FOOTER
+       ======================== */
+    footer {
+      background: var(--bg-off);
+      border-top: 1px solid var(--border);
+      padding: 36px 0;
+      font-size: 0.85rem;
+      color: var(--text-light);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-weight: 500;
+    }
+
+    .footer-links a:hover {
+      color: var(--obsidian);
+    }
+
+    /* Floating WA pill */
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 40;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      background: var(--obsidian);
+      color: #FFFFFF;
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      box-shadow: 0 14px 32px -12px rgba(10, 13, 20, 0.55);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .wa-float:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 36px -12px rgba(10, 13, 20, 0.65);
+    }
+
+    .wa-float .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--amber-bright);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 28px;
+      transform: translate(-50%, 16px);
+      background: var(--obsidian);
+      color: #FFFFFF;
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 60;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      box-shadow: var(--shadow-dark);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    /* ========================
+       RESPONSIVE
+       ======================== */
+    @media (max-width: 980px) {
+      .nav-links {
+        display: none;
+      }
+      .mobile-toggle {
+        display: inline-flex;
+      }
+      .problem-grid,
+      .services-grid,
+      .portfolio-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .pricing-grid,
+      .cred-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 680px) {
+      section {
+        padding: 64px 0;
+      }
+      .hero {
+        padding: 68px 0 64px;
+      }
+      .hero-metrics,
+      .problem-grid,
+      .services-grid,
+      .portfolio-grid,
+      .process-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-actions .btn {
+        display: none;
+      }
+      .cta-box {
+        padding: 42px 24px;
+      }
+      .price-card,
+      .cred-card {
+        padding: 26px 22px;
+      }
+      .wa-float span.label {
+        display: none;
+      }
+      .wa-float {
+        padding: 14px;
+        border-radius: 999px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .tilt-card { transform: none !important; transition: none; }
+      .hero-benzene, .hero-content { transform: none !important; opacity: 1 !important; }
+    }
+  </style>
 </head>
-<body class="antialiased selection:bg-amber-500 selection:text-white">
+<body>
 
-    <!-- 1. NAVBAR STICKY -->
-    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 bg-white/85 backdrop-blur-xl border-b border-neutral-200/80">
-        <div id="scroll-progress"></div>
-        <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between gap-4">
-            <!-- Brand Logo + Nama Perusahaan (Tanpa PT) -->
-            <a href="#" class="flex items-center gap-3.5 shrink-0 group">
-                <img src="logo.png" alt="Logo Saka Katalis Nusantara" onerror="this.style.display='none'" class="h-10 sm:h-11 w-auto object-contain shrink-0">
-                <div class="flex flex-col leading-tight">
-                    <span class="font-display font-extrabold text-sm sm:text-base tracking-tight text-obsidian whitespace-nowrap">SAKA KATALIS NUSANTARA</span>
-                    <span class="text-[10px] font-medium tracking-widest uppercase text-neutral-500 hidden sm:block">Creative &amp; Digital Production</span>
-                </div>
+  <!-- ========================
+       STICKY GLASSMORPHISM NAVBAR
+       ======================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Beranda PT Saka Katalis Nusantara">
+        <div class="brand-mark" id="brandMark">
+          <img
+            src="logo.png"
+            alt="Logo PT Saka Katalis Nusantara"
+            onerror="if(!this.dataset.remoteTried){this.dataset.remoteTried='1';this.src='https://sakakatalisnusantara.pages.dev/logo.png';}else{this.onerror=null;document.getElementById('brandMark').classList.add('is-fallback');}"
+          />
+          <svg class="brand-fallback" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <polygon points="12,2.5 20.2,7.25 20.2,16.75 12,21.5 3.8,16.75 3.8,7.25" stroke="#F59E0B" stroke-width="1.8" />
+            <circle cx="12" cy="12" r="3" fill="#FFFFFF" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">SAKA KATALIS NUSANTARA</span>
+          <span class="brand-sub">Minima Production</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#layanan">Layanan</a>
+        <a href="#portofolio">Portofolio</a>
+        <a href="#harga">Paket &amp; Harga</a>
+        <a href="#legalitas">Legalitas &amp; Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          class="btn btn-obsidian btn-sm"
+          href="https://wa.me/6281944112002?text=Halo%20PT%20Saka%20Katalis%20Nusantara%20%2F%20Minima%20Production%2C%20saya%20ingin%20konsultasi%20proyek%20dan%20meminta%20audit%20website%20atau%20media%20sosial%20gratis."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Konsultasi Proyek
+        </a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Buka menu navigasi" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" aria-label="Navigasi mobile">
+      <a href="#layanan">Layanan</a>
+      <a href="#portofolio">Portofolio</a>
+      <a href="#harga">Paket &amp; Harga</a>
+      <a href="#legalitas">Legalitas &amp; Kontak</a>
+      <a
+        class="btn btn-obsidian"
+        style="width:100%; text-align:center;"
+        href="https://wa.me/6281944112002?text=Halo%20PT%20Saka%20Katalis%20Nusantara%20%2F%20Minima%20Production%2C%20saya%20ingin%20konsultasi%20proyek%20dan%20meminta%20audit%20website%20atau%20media%20sosial%20gratis."
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Konsultasi Proyek
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ========================
+         HERO SECTION
+         ======================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-benzene" id="heroBenzene" aria-hidden="true"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content" id="heroContent">
+          <div class="editorial-badge">
+            <span class="dot" aria-hidden="true"></span>
+            <span>Partner Digital B2B Surabaya &bull; PT Saka Katalis Nusantara</span>
+          </div>
+
+          <h1 id="hero-title">
+            Bangun Kredibilitas Digital yang <span class="amber-underline">Menghasilkan Klien B2B</span>
+          </h1>
+
+          <p class="hero-sub">
+            Dari pembuatan website profesional dengan skema <strong>free preview sebelum publish</strong>,
+            pengelolaan Meta Ads &amp; Google Ads, hingga produksi konten kreatif melalui unit agensi
+            <strong>Minima Production</strong> — dirancang khusus untuk importir, distributor bahan baku, dan UMKM/UKM berkembang di Indonesia.
+          </p>
+
+          <div class="hero-cta-group">
+            <a
+              href="https://wa.me/6281944112002?text=Halo%20PT%20Saka%20Katalis%20Nusantara%20%2F%20Minima%20Production%2C%20saya%20ingin%20meminta%20audit%20gratis%20untuk%20website%20%26%20media%20sosial%20perusahaan%20kami."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-obsidian btn-lg"
+            >
+              Minta Audit Web &amp; Sosmed Gratis
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
             </a>
+            <a href="#harga" class="btn btn-outline btn-lg">
+              Lihat Paket &amp; Harga Transparan
+            </a>
+          </div>
 
-            <!-- Menu Navigasi Desktop -->
-            <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-neutral-600">
-                <a href="#layanan" class="hover:text-obsidian transition-colors">Layanan</a>
-                <a href="#portofolio" class="hover:text-obsidian transition-colors">Portofolio</a>
-                <a href="#tentang" class="hover:text-obsidian transition-colors">Tentang Kami</a>
-                <a href="#kontak" class="hover:text-obsidian transition-colors">Kontak</a>
-            </nav>
+          <div class="hero-metrics" aria-label="Ringkasan penawaran">
+            <div class="hero-metric">
+              <strong>Rp6,5 Juta</strong>
+              <span>Tahun 1 + Setup (sebelum PPN)</span>
+            </div>
+            <div class="hero-metric">
+              <strong>Free Preview</strong>
+              <span>Tinjau desain sebelum publish</span>
+            </div>
+            <div class="hero-metric">
+              <strong>Surabaya &amp; ID</strong>
+              <span>Fokus B2B, Industri &amp; UMKM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            <!-- Primary CTA & Mobile Toggle -->
-            <div class="flex items-center gap-3 shrink-0">
-                <a href="https://wa.me/6281944112002?text=Halo%20Saka%20Katalis%20Nusantara,%20saya%20ingin%20konsultasi%20proyek%20kreatif." 
-                   target="_blank" 
-                   rel="noopener noreferrer"
-                   class="magnetic-btn hidden sm:inline-flex items-center gap-2 bg-obsidian text-white text-xs sm:text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-amber-600 shadow-sm">
-                    <span>Konsultasi Proyek</span>
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+    <!-- ========================
+         MASALAH & TARGET AUDIENS
+         ======================== -->
+    <section class="section-off" aria-labelledby="masalah-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Mengapa Banyak Bisnis B2B Kehilangan Leads</span>
+          <h2 id="masalah-title">Calon buyer mengecek jejak digital Anda sebelum menghubungi tim sales.</h2>
+          <p>
+            Kami membantu perusahaan yang memiliki produk dan reputasi lapangan kuat agar tampil meyakinkan di mesin pencari maupun media sosial.
+          </p>
+        </div>
+
+        <div class="problem-grid">
+          <article class="problem-card reveal">
+            <span class="problem-index">01</span>
+            <h3>Belum Punya Website Resmi</h3>
+            <p>
+              Saat calon mitra atau tim procurement mencari nama perusahaan di Google, tidak adanya domain resmi menurunkan kepercayaan dan memperlambat proses verifikasi vendor.
+            </p>
+          </article>
+
+          <article class="problem-card reveal">
+            <span class="problem-index">02</span>
+            <h3>Website Lama &amp; Lambat</h3>
+            <p>
+              Tampilan usang, tidak responsif di ponsel, atau minim tombol WhatsApp/email aktif membuat pengunjung pergi sebelum sempat meminta penawaran harga (RFQ).
+            </p>
+          </article>
+
+          <article class="problem-card reveal">
+            <span class="problem-index">03</span>
+            <h3>Media Sosial Tidak Aktif</h3>
+            <p>
+              Profil bisnis yang kosong atau jarang diperbarui memberi kesan operasional pasif, sehingga peluang dari iklan berbayar dan pencarian organik tidak terkonversi maksimal.
+            </p>
+          </article>
+        </div>
+
+        <div class="target-strip reveal">
+          <span class="target-strip-label">Fokus Klien Kami</span>
+          <div class="target-pills">
+            <span class="target-pill">Perusahaan B2B</span>
+            <span class="target-pill">Importir &amp; Distributor Bahan Baku (mis. Bijih Plastik)</span>
+            <span class="target-pill">Manufaktur &amp; Supplier Industri</span>
+            <span class="target-pill">UMKM &amp; UKM Siap Naik Kelas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         PRIORITAS LAYANAN (3D Tilt)
+         ======================== -->
+    <section id="layanan" aria-labelledby="layanan-title">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow">Tiga Pilar Layanan Prioritas</span>
+          <h2 id="layanan-title">Satu mitra terintegrasi untuk fondasi web, akuisisi trafik, dan konten merek.</h2>
+          <p>
+            Mulai dari website resmi yang siap tayang, optimasi iklan terukur, hingga dukungan kreatif oleh <strong>Minima Production</strong>.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Pilar 1 (Featured Obsidian) -->
+          <article class="service-card featured tilt-card reveal">
+            <span class="service-tag">Prioritas 01 &bull; Fondasi</span>
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                <line x1="3" y1="9" x2="21" y2="9"></line>
+                <line x1="8" y1="14" x2="12" y2="14"></line>
+              </svg>
+            </div>
+            <h3>Pembuatan Website &amp; Maintenance</h3>
+            <p>
+              Website company profile dan landing page B2B yang cepat, rapi di mobile, siap SEO dasar, dan langsung terhubung ke alur permintaan penawaran.
+            </p>
+            <ul class="check-list">
+              <li>
+                <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8.25 8.25a1 1 0 01-1.414 0l-3.75-3.75a1 1 0 111.414-1.414l3.043 3.043 7.543-7.543a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>Skema <strong>free preview</strong> sebelum publish resmi</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8.25 8.25a1 1 0 01-1.414 0l-3.75-3.75a1 1 0 111.414-1.414l3.043 3.043 7.543-7.543a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>Struktur katalog produk/layanan siap B2B &amp; RFQ</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8.25 8.25a1 1 0 01-1.414 0l-3.75-3.75a1 1 0 111.414-1.414l3.043 3.043 7.543-7.543a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>Setup domain, SSL, Open Graph &amp; maintenance tahunan</span>
+              </li>
+            </ul>
+            <div class="service-foot">Mulai Rp6.500.000 Tahun 1 (sebelum PPN)</div>
+          </article>
+
+          <!-- Pilar 2 -->
+          <article class="service-card tilt-card reveal">
+            <span class="service-tag">Prioritas 02 &bull; Akuisisi</span>
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+                <polyline points="16 7 22 7 22 13"></polyline>
+              </svg>
+            </div>
+            <h3>Meta Ads &amp; Google Ads Management</h3>
+            <p>
+              Manajemen kampanye iklan digital berbasis data untuk menangkap permintaan pencarian aktif di Google serta membangun prospek terarah di Instagram &amp; Facebook.
+            </p>
+            <ul class="check-list">
+              <li>
+                <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8.25 8.25a1 1 0 01-1.414 0l-3.75-3.75a1 1 0 111.414-1.414l3.043 3.043 7.543-7.543a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>Riset kata kunci B2B &amp; segmentasi audiens lokal/nasional</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8.25 8.25a1 1 0 01-1.414 0l-3.75-3.75a1 1 0 111.414-1.414l3.043 3.043 7.543-7.543a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>Tracking konversi WhatsApp, klik email &amp; formulir</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8.25 8.25a1 1 0 01-1.414 0l-3.75-3.75a1 1 0 111.414-1.414l3.043 3.043 7.543-7.543a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>Laporan performa ringkas &amp; optimasi anggaran rutin</span>
+              </li>
+            </ul>
+            <div class="service-foot">Menyesuaikan target &amp; skala anggaran iklan</div>
+          </article>
+
+          <!-- Pilar 3 -->
+          <article class="service-card tilt-card reveal">
+            <span class="service-tag">Prioritas 03 &bull; Minima Production</span>
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+              </svg>
+            </div>
+            <h3>Konten &amp; Produksi Kreatif</h3>
+            <p>
+              Didukung unit kreatif <strong>Minima Production</strong> untuk memperkuat citra profesional website dan menghidupkan akun media sosial yang selama ini pasif.
+            </p>
+            <ul class="check-list">
+              <li>
+                <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8.25 8.25a1 1 0 01-1.414 0l-3.75-3.75a1 1 0 111.414-1.414l3.043 3.043 7.543-7.543a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>Produksi materi visual profil, produk &amp; fasilitas usaha</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8.25 8.25a1 1 0 01-1.414 0l-3.75-3.75a1 1 0 111.414-1.414l3.043 3.043 7.543-7.543a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>Desain kreatif iklan &amp; konten edukasi B2B</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8.25 8.25a1 1 0 01-1.414 0l-3.75-3.75a1 1 0 111.414-1.414l3.043 3.043 7.543-7.543a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>Copywriting tajam untuk website, katalog &amp; sosmed</span>
+              </li>
+            </ul>
+            <div class="service-foot">Add-on atau paket bundel sesuai kebutuhan</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         PORTOFOLIO & REFERENSI STRUKTUR
+         ======================== -->
+    <section id="portofolio" class="section-off" aria-labelledby="portofolio-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Portofolio &amp; Referensi Struktur</span>
+          <h2 id="portofolio-title">Contoh pendekatan digital untuk B2B, sains, dan merek lokal.</h2>
+          <p>
+            Filter berdasarkan kategori layanan untuk melihat contoh struktur website, kerangka kampanye iklan, dan produksi konten kami.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter portofolio">
+          <button class="filter-btn active" type="button" role="tab" aria-selected="true" data-filter="all">Semua</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="web">Website B2B</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="ads">Iklan &amp; Growth</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="content">Konten Kreatif</button>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- Referensi Nyata: prosperascience.com -->
+          <article class="portfolio-card tilt-card reveal" data-category="web">
+            <div class="portfolio-thumb">
+              <!-- EDIT MANUAL: Jika ingin menampilkan tangkapan layar asli, letakkan gambar di folder repo lalu aktifkan tag <img> berikut -->
+              <!-- <img class="thumb-photo" src="./portfolio-prospera.jpg" alt="Tampilan website prosperascience.com" /> -->
+              <span class="thumb-chip">Referensi Struktur</span>
+              <div class="thumb-mockup-label">
+                prosperascience.com
+                <small>Arsitektur Informasi &amp; Kredibilitas Sains</small>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <h3>Referensi Klien / Struktur: Prospera Science</h3>
+              <p>
+                Salah satu contoh pelengkap struktur website berbasis informasi terkurasi, navigasi rapi, dan presentasi kredibilitas profesional untuk audiens niche.
+              </p>
+              <a class="portfolio-link" href="https://prosperascience.com" target="_blank" rel="noopener noreferrer">
+                Kunjungi prosperascience.com
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Blueprint B2B Importir / Bahan Baku -->
+          <article class="portfolio-card tilt-card reveal" data-category="web">
+            <div class="portfolio-thumb light">
+              <!-- EDIT MANUAL: Ganti dengan foto proyek asli ./portfolio-b2b.jpg -->
+              <span class="thumb-chip">Blueprint Website B2B</span>
+              <div class="thumb-mockup-label">
+                Katalog Importir &amp; Distributor
+                <small>Contoh: Bahan Baku &amp; Bijih Plastik</small>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <h3>Company Profile &amp; Katalog RFQ Bahan Baku</h3>
+              <p>
+                Dirancang untuk importir/distributor agar tim purchasing mudah meninjau spesifikasi grade produk, legalitas perusahaan, dan mengirim inquiry langsung via WhatsApp/email.
+              </p>
+              <a
+                class="portfolio-link"
+                href="https://wa.me/6281944112002?text=Halo%2C%20saya%20tertarik%20melihat%20contoh%20preview%20website%20untuk%20bisnis%20B2B%2Fdistributor%20bahan%20baku."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Minta Contoh Free Preview
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Iklan & Growth -->
+          <article class="portfolio-card tilt-card reveal" data-category="ads">
+            <div class="portfolio-thumb">
+              <!-- EDIT MANUAL: Ganti dengan foto laporan/studi kasus asli ./portfolio-ads.jpg -->
+              <span class="thumb-chip">Iklan &amp; Growth</span>
+              <div class="thumb-mockup-label">
+                Google Search + Meta Ads
+                <small>Funnel Akuisisi Leads B2B &amp; UMKM</small>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <h3>Kampanye Pencarian &amp; Retargeting Prospek</h3>
+              <p>
+                Menghubungkan kata kunci intent tinggi (supplier, distributor, grosir Surabaya/Indonesia) ke landing page cepat dengan tracking klik WhatsApp yang terukur.
+              </p>
+              <a
+                class="portfolio-link"
+                href="https://wa.me/6281944112002?text=Halo%2C%20saya%20ingin%20berdiskusi%20tentang%20pengelolaan%20Meta%20Ads%20atau%20Google%20Ads%20untuk%20bisnis%20saya."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Konsultasi Strategi Iklan
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Konten Kreatif Minima Production -->
+          <article class="portfolio-card tilt-card reveal" data-category="content">
+            <div class="portfolio-thumb light">
+              <!-- EDIT MANUAL: Ganti dengan foto/still video asli ./portfolio-content.jpg -->
+              <span class="thumb-chip">Minima Production</span>
+              <div class="thumb-mockup-label">
+                Aset Visual &amp; Aktivasi Sosmed
+                <small>Profil Usaha, Produk &amp; Kreatif Iklan</small>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <h3>Produksi Konten Pendukung Website &amp; Sosmed</h3>
+              <p>
+                Membantu bisnis yang media sosialnya belum aktif dengan konten visual profesional, copywriting ringkas, serta materi kreatif siap tayang untuk mendukung performa iklan.
+              </p>
+              <a
+                class="portfolio-link"
+                href="https://wa.me/6281944112002?text=Halo%20Minima%20Production%2C%20saya%20ingin%20bertanya%20soal%20dukungan%20konten%20kreatif%20dan%20aktivasi%20media%20sosial."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Diskusi Kebutuhan Konten
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <p class="portfolio-note">
+          *Slot gambar portofolio siap diganti dengan aset foto/tangkapan layar proyek terbaru Anda kapan saja.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========================
+         ALUR KERJA (FREE PREVIEW)
+         ======================== -->
+    <section aria-labelledby="proses-title">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow">Alur Kerja Transparan</span>
+          <h2 id="proses-title">Lihat hasil awal dulu, baru putuskan publish.</h2>
+          <p>Skema kerja yang dirancang untuk meminimalkan risiko bagi pemilik usaha dan manajemen B2B.</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step reveal">
+            <span class="step-num">LANGKAH 01</span>
+            <h3>Audit &amp; Diskusi Singkat</h3>
+            <p>Kirim profil bisnis atau link website/sosmed lama Anda via WhatsApp untuk audit gratis dan pemetaan kebutuhan.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="step-num">LANGKAH 02</span>
+            <h3>Free Preview Website</h3>
+            <p>Kami bangun pratinjau halaman utama agar Anda bisa menilai arah desain, copywriting, dan struktur konversinya.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="step-num">LANGKAH 03</span>
+            <h3>Revisi &amp; Finalisasi</h3>
+            <p>Setelah cocok, kami selesaikan seluruh halaman, integrasi domain, tombol kontak, serta pengaturan SEO/Open Graph.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="step-num">LANGKAH 04</span>
+            <h3>Publish &amp; Optimasi</h3>
+            <p>Website tayang resmi, siap didukung maintenance tahunan serta kampanye Meta Ads, Google Ads, dan konten Minima.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         PAKET & HARGA TRANSPARAN
+         ======================== -->
+    <section id="harga" class="section-off" aria-labelledby="harga-title">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow">Paket &amp; Harga Transparan</span>
+          <h2 id="harga-title">Investasi jelas sejak awal, tanpa biaya tersembunyi.</h2>
+          <p>
+            Seluruh harga di bawah tercantum sebelum PPN dan berlaku dengan skema <strong>free preview sebelum publish</strong>.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Tahun 1 -->
+          <article class="price-card primary reveal">
+            <span class="price-badge">Tahun 1 &bull; Pembuatan + Setup</span>
+            <h3 class="price-title">Paket Website Profesional B2B</h3>
+            <p class="price-desc">Ideal untuk perusahaan baru, pembaruan website usang, atau importir/UMKM yang ingin segera tampil meyakinkan.</p>
+
+            <div class="price-amount">
+              <span class="value">Rp6.500.000</span>
+              <span class="unit">/ tahun pertama</span>
+            </div>
+            <div class="price-tax-note">Harga sebelum PPN &bull; Skema free preview sebelum publish</div>
+
+            <ul class="check-list">
+              <li>
+                <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8.25 8.25a1 1 0 01-1.414 0l-3.75-3.75a1 1 0 111.414-1.414l3.043 3.043 7.543-7.543a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>Desain kustom responsif (desktop &amp; mobile) + copywriting B2B</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8.25 8.25a1 1 0 01-1.414 0l-3.75-3.75a1 1 0 111.414-1.414l3.043 3.043 7.543-7.543a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>Setup hosting/deploy cepat, SSL aman, dan optimasi kecepatan</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8.25 8.25a1 1 0 01-1.414 0l-3.75-3.75a1 1 0 111.414-1.414l3.043 3.043 7.543-7.543a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>Integrasi WhatsApp otomatis, email bisnis aktif, &amp; Open Graph</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8.25 8.25a1 1 0 01-1.414 0l-3.75-3.75a1 1 0 111.414-1.414l3.043 3.043 7.543-7.543a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>Struktur siap dihubungkan ke Meta Ads &amp; Google Ads</span>
+              </li>
+            </ul>
+
+            <div class="price-footer">
+              <a
+                href="https://wa.me/6281944112002?text=Halo%20PT%20Saka%20Katalis%20Nusantara%2C%20saya%20ingin%20klaim%20skema%20free%20preview%20Paket%20Website%20Tahun%201%20(Rp6.500.000%20sebelum%20PPN)."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-amber btn-lg"
+                style="width:100%;"
+              >
+                Ajukan Free Preview Sekarang
+              </a>
+            </div>
+          </article>
+
+          <!-- Maintenance Tahunan -->
+          <article class="price-card reveal">
+            <span class="price-badge">Tahun 2+ &bull; Perpanjangan</span>
+            <h3 class="price-title">Maintenance &amp; Perpanjangan Tahunan</h3>
+            <p class="price-desc">Menjaga website tetap online, aman, cepat, dan relevan seiring perkembangan bisnis Anda.</p>
+
+            <div class="price-amount">
+              <span class="value">Rp1.500.000</span>
+              <span class="unit">/ tahun</span>
+            </div>
+            <div class="price-tax-note">Harga sebelum PPN</div>
+
+            <ul class="check-list">
+              <li>
+                <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8.25 8.25a1 1 0 01-1.414 0l-3.75-3.75a1 1 0 111.414-1.414l3.043 3.043 7.543-7.543a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>Perpanjangan infrastruktur &amp; pemantauan uptime</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8.25 8.25a1 1 0 01-1.414 0l-3.75-3.75a1 1 0 111.414-1.414l3.043 3.043 7.543-7.543a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>Pembaruan teks, kontak, atau konten minor berkala</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8.25 8.25a1 1 0 01-1.414 0l-3.75-3.75a1 1 0 111.414-1.414l3.043 3.043 7.543-7.543a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>Dukungan teknis langsung via WhatsApp</span>
+              </li>
+            </ul>
+
+            <div class="price-footer">
+              <a
+                href="https://wa.me/6281944112002?text=Halo%20PT%20Saka%20Katalis%20Nusantara%2C%20saya%20ingin%20tanya%20detail%20layanan%20maintenance%20website%20%2B%20add-on%20Meta%2FGoogle%20Ads."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-lg"
+                style="width:100%;"
+              >
+                Tanya Add-On Ads &amp; Konten
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Payment Methods -->
+        <div class="payment-bar reveal">
+          <div class="payment-label">
+            Metode Pembayaran Resmi
+            <span>Praktis untuk transaksi perusahaan maupun UMKM</span>
+          </div>
+          <div class="payment-methods">
+            <span class="pay-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><path d="M14 14h3v3h-3zM20 14v7h-3M14 20h3"></path></svg>
+              QRIS
+            </span>
+            <span class="pay-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>
+              Kartu Kredit / Debit
+            </span>
+            <span class="pay-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10l9-6 9 6"></path><line x1="4" y1="10" x2="4" y2="19"></line><line x1="9" y1="10" x2="9" y2="19"></line><line x1="15" y1="10" x2="15" y2="19"></line><line x1="20" y1="10" x2="20" y2="19"></line><line x1="2" y1="19" x2="22" y2="19"></line></svg>
+              Virtual Account
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         KREDIBILITAS & LEGALITAS
+         ======================== -->
+    <section id="legalitas" aria-labelledby="legalitas-title">
+      <div class="container">
+        <div class="cred-grid">
+          <div class="cred-card reveal">
+            <span class="eyebrow">Kredibilitas &amp; Legalitas</span>
+            <h2 id="legalitas-title" style="font-size: clamp(1.6rem, 2.8vw, 2.15rem); margin-bottom: 12px;">
+              Berbadan hukum jelas, berbasis di Surabaya.
+            </h2>
+            <p style="margin: 0; color: var(--text-muted); font-size: 0.95rem;">
+              <strong>PT Saka Katalis Nusantara</strong> menjalankan unit agensi digital &amp; kreatif <strong>Minima Production</strong> untuk melayani perusahaan B2B, importir/distributor, dan UMKM di seluruh Indonesia dengan transaksi yang tertib dan transparan.
+            </p>
+
+            <!-- EDIT MANUAL: Masukkan Nomor Induk Berusaha (NIB) resmi Anda di bawah ini -->
+            <div class="nib-badge" aria-label="Informasi Nomor Induk Berusaha">
+              <div class="nib-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <polyline points="9 12 11 14 15 10"></polyline>
+                </svg>
+              </div>
+              <div class="nib-text">
+                <small>Nomor Induk Berusaha (NIB) Resmi</small>
+                <strong id="nibNumber">[ISI NOMOR NIB RESMI — PT SAKA KATALIS NUSANTARA]</strong>
+              </div>
+            </div>
+
+            <p style="margin: 0; font-size: 0.84rem; color: var(--text-light);">
+              Domisili operasional: Surabaya, Jawa Timur, Indonesia &bull; Tersedia faktur &amp; administrasi kerja sama B2B.
+            </p>
+          </div>
+
+          <div class="cred-card reveal">
+            <span class="eyebrow">Kontak Resmi &amp; Verifikasi</span>
+            <h3 style="font-size: 1.25rem; margin-bottom: 16px;">Hubungi kami langsung</h3>
+
+            <div class="contact-list">
+              <!-- WhatsApp -->
+              <div class="contact-row">
+                <div class="contact-info">
+                  <small>WhatsApp (Audit Web &amp; Sosmed Gratis)</small>
+                  <a
+                    href="https://wa.me/6281944112002?text=Halo%20PT%20Saka%20Katalis%20Nusantara%20%2F%20Minima%20Production%2C%20saya%20ingin%20meminta%20audit%20gratis%20untuk%20website%20%26%20media%20sosial%20perusahaan%20kami."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    +62 819-4411-2002
+                  </a>
+                </div>
+                <a
+                  class="btn btn-obsidian btn-sm"
+                  href="https://wa.me/6281944112002?text=Halo%20PT%20Saka%20Katalis%20Nusantara%20%2F%20Minima%20Production%2C%20saya%20ingin%20meminta%20audit%20gratis%20untuk%20website%20%26%20media%20sosial%20perusahaan%20kami."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Chat WA
                 </a>
+              </div>
 
-                <!-- Tombol Hamburger Mobile -->
-                <button id="mobile-menu-btn" class="lg:hidden p-2 text-obsidian rounded-lg hover:bg-neutral-100 focus:outline-none" aria-label="Menu Navigasi">
-                    <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16"></path></svg>
-                    <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M6 18L18 6M6 6l12 12"></path></svg>
+              <!-- Email Aktif (Klik + Salin) -->
+              <div class="contact-row">
+                <div class="contact-info">
+                  <small>Email Bisnis</small>
+                  <!-- EDIT MANUAL: Sesuaikan alamat email aktif perusahaan jika berbeda -->
+                  <a href="mailto:halo@sakakatalisnusantara.com" id="businessEmail">halo@sakakatalisnusantara.com</a>
+                </div>
+                <button class="copy-btn" type="button" id="copyEmailBtn" aria-label="Salin alamat email bisnis">
+                  Salin
                 </button>
-            </div>
-        </div>
+              </div>
 
-        <!-- Dropdown Menu Mobile -->
-        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-neutral-200 px-6 py-5 space-y-3 shadow-lg">
-            <a href="#layanan" class="mobile-link block py-1.5 text-sm font-medium text-neutral-700 hover:text-amber-600">Layanan</a>
-            <a href="#portofolio" class="mobile-link block py-1.5 text-sm font-medium text-neutral-700 hover:text-amber-600">Portofolio</a>
-            <a href="#tentang" class="mobile-link block py-1.5 text-sm font-medium text-neutral-700 hover:text-amber-600">Tentang Kami</a>
-            <a href="#kontak" class="mobile-link block py-1.5 text-sm font-medium text-neutral-700 hover:text-amber-600">Kontak</a>
-            <div class="pt-2">
-                <a href="https://wa.me/6281944112002?text=Halo%20Saka%20Katalis%20Nusantara,%20saya%20ingin%20konsultasi%20proyek%20kreatif." 
-                   target="_blank" 
-                   rel="noopener noreferrer"
-                   class="block w-full text-center px-5 py-3 text-sm font-semibold text-white bg-obsidian rounded-full hover:bg-amber-600">
-                    Konsultasi Proyek
+              <!-- LinkedIn Perusahaan / Direktur -->
+              <div class="contact-row">
+                <div class="contact-info">
+                  <small>LinkedIn Perusahaan / Direktur</small>
+                  <!-- EDIT MANUAL: Ganti URL href di bawah dengan tautan LinkedIn resmi perusahaan atau direktur -->
+                  <a
+                    href="https://www.linkedin.com/company/pt-saka-katalis-nusantara"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    linkedin.com/company/pt-saka-katalis-nusantara
+                  </a>
+                </div>
+                <a
+                  class="copy-btn"
+                  href="https://www.linkedin.com/company/pt-saka-katalis-nusantara"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Buka
                 </a>
+              </div>
             </div>
+          </div>
         </div>
-    </header>
-
-    <!-- 2. HERO SECTION (BENZENE PARALLAX & WORD REVEAL) -->
-    <section id="hero-section" class="relative pt-32 pb-24 lg:pt-44 lg:pb-36 editorial-grid-bg border-b border-neutral-200 overflow-hidden">
-        <!-- Layer Latar Benzena dengan Parallax Depth -->
-        <div id="benzene-layer" class="benzene-parallax-layer"></div>
-        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#FAFAFA]/90 pointer-events-none"></div>
-
-        <div id="hero-content" class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 will-change-transform">
-            <div class="max-w-4xl">
-                <!-- Eyebrow Tag -->
-                <div class="reveal inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/95 backdrop-blur-md border border-neutral-200 shadow-xs mb-8">
-                    <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
-                    <span class="text-xs font-semibold tracking-wider uppercase text-neutral-700">Saka Katalis Nusantara • Surabaya</span>
-                </div>
-
-                <!-- Main Headline -->
-                <h1 id="hero-headline" class="font-display font-extrabold text-4xl sm:text-5xl lg:text-7xl tracking-tight text-obsidian leading-[1.1]">
-                    Mengkatalisasi Pertumbuhan Bisnis Melalui <span class="text-amber-600">Narasi Visual</span> yang Presisi.
-                </h1>
-
-                <!-- Sub-headline -->
-                <p class="reveal reveal-delay-2 mt-6 sm:mt-8 text-base sm:text-lg lg:text-xl text-neutral-600 max-w-2xl leading-relaxed font-normal">
-                    Kami membantu brand dan perusahaan membangun otoritas digital lewat produksi video berkelas, identitas desain strategis, dan manajemen konten yang terukur.
-                </p>
-
-                <!-- Action Buttons -->
-                <div class="reveal reveal-delay-3 mt-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-                    <a href="#portofolio" class="magnetic-btn inline-flex justify-center items-center gap-2.5 bg-obsidian text-white font-semibold text-sm sm:text-base px-8 py-4 rounded-full hover:bg-neutral-800 shadow-md">
-                        <span>Lihat Portofolio</span>
-                        <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                    </a>
-                    <a href="https://wa.me/6281944112002?text=Halo%20Saka%20Katalis%20Nusantara,%20saya%20tertarik%20diskusi%20kebutuhan%20konten%20digital%20brand%20kami." 
-                       target="_blank" 
-                       rel="noopener noreferrer"
-                       class="magnetic-btn inline-flex justify-center items-center gap-2.5 bg-white text-obsidian border border-neutral-300 font-semibold text-sm sm:text-base px-8 py-4 rounded-full hover:border-amber-600 hover:text-amber-700">
-                        <svg class="w-5 h-5 text-amber-600" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
-                        <span>Hubungi via WhatsApp</span>
-                    </a>
-                </div>
-            </div>
-        </div>
+      </div>
     </section>
 
-    <!-- 3. LAYANAN UTAMA (GRID 3 KOLOM) -->
-    <section id="layanan" class="py-24 lg:py-32 bg-white border-b border-neutral-200">
-        <div class="max-w-7xl mx-auto px-6 lg:px-10">
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 reveal">
-                <div>
-                    <p class="text-xs font-bold uppercase tracking-widest text-amber-600 mb-3">Kapabilitas Inti</p>
-                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight text-obsidian">
-                        Solusi Kreatif Terintegrasi.
-                    </h2>
-                </div>
-                <p class="text-neutral-600 max-w-md mt-4 md:mt-0 text-sm sm:text-base leading-relaxed">
-                    Setiap aset dirancang berbasis riset audiens agar tidak sekadar estetis, tetapi efektif mendorong kepercayaan dan pertumbuhan bisnis.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Card 1: Video Production -->
-                <div class="apple-card reveal reveal-delay-1 group relative bg-neutral-50 border border-neutral-200 rounded-2xl p-8 lg:p-10 hover:bg-obsidian hover:border-obsidian flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-obsidian text-amber-400 group-hover:bg-amber-500 group-hover:text-obsidian flex items-center justify-center mb-8 transition-colors">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
-                        </div>
-                        <span class="text-xs font-mono uppercase tracking-wider text-neutral-400 group-hover:text-amber-400 transition-colors">01 / Visual Motion</span>
-                        <h3 class="font-display font-bold text-xl sm:text-2xl text-obsidian group-hover:text-white mt-2 mb-4 transition-colors">Video Production</h3>
-                        <p class="text-neutral-600 group-hover:text-neutral-300 text-sm leading-relaxed mb-8 transition-colors">
-                            Produksi video profil perusahaan, dokumentasi lapangan, iklan komersial, hingga konten vertikal berstandar sinematik dengan tata suara jernih.
-                        </p>
-                    </div>
-                    <ul class="text-xs font-medium text-neutral-500 group-hover:text-neutral-400 space-y-2.5 border-t border-neutral-200 group-hover:border-slateborder pt-5 transition-colors">
-                        <li>• Company Profile &amp; Dokumentasi</li>
-                        <li>• Commercial &amp; Product Videography</li>
-                        <li>• Short-Form Social Video Editing</li>
-                    </ul>
-                </div>
-
-                <!-- Card 2: Branding & Design -->
-                <div class="apple-card reveal reveal-delay-2 group relative bg-neutral-50 border border-neutral-200 rounded-2xl p-8 lg:p-10 hover:bg-obsidian hover:border-obsidian flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-obsidian text-amber-400 group-hover:bg-amber-500 group-hover:text-obsidian flex items-center justify-center mb-8 transition-colors">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"></path></svg>
-                        </div>
-                        <span class="text-xs font-mono uppercase tracking-wider text-neutral-400 group-hover:text-amber-400 transition-colors">02 / Visual Identity</span>
-                        <h3 class="font-display font-bold text-xl sm:text-2xl text-obsidian group-hover:text-white mt-2 mb-4 transition-colors">Branding &amp; Design</h3>
-                        <p class="text-neutral-600 group-hover:text-neutral-300 text-sm leading-relaxed mb-8 transition-colors">
-                            Perancangan sistem identitas visual menyeluruh, mulai dari logo, panduan merek, pitch deck korporat, hingga aset grafis kampanye.
-                        </p>
-                    </div>
-                    <ul class="text-xs font-medium text-neutral-500 group-hover:text-neutral-400 space-y-2.5 border-t border-neutral-200 group-hover:border-slateborder pt-5 transition-colors">
-                        <li>• Brand Identity &amp; Logo System</li>
-                        <li>• Corporate Pitch Deck &amp; Editorial</li>
-                        <li>• Key Visual &amp; Marketing Collateral</li>
-                    </ul>
-                </div>
-
-                <!-- Card 3: Digital Campaign & Social Media -->
-                <div class="apple-card reveal reveal-delay-3 group relative bg-neutral-50 border border-neutral-200 rounded-2xl p-8 lg:p-10 hover:bg-obsidian hover:border-obsidian flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-obsidian text-amber-400 group-hover:bg-amber-500 group-hover:text-obsidian flex items-center justify-center mb-8 transition-colors">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z"></path></svg>
-                        </div>
-                        <span class="text-xs font-mono uppercase tracking-wider text-neutral-400 group-hover:text-amber-400 transition-colors">03 / Growth Strategy</span>
-                        <h3 class="font-display font-bold text-xl sm:text-2xl text-obsidian group-hover:text-white mt-2 mb-4 transition-colors">Social Media &amp; Campaign</h3>
-                        <p class="text-neutral-600 group-hover:text-neutral-300 text-sm leading-relaxed mb-8 transition-colors">
-                            Pengelolaan kanal media sosial berbasis kalender editorial terukur, penulisan copywriting persuasif, serta eksekusi kampanye digital lintas platform.
-                        </p>
-                    </div>
-                    <ul class="text-xs font-medium text-neutral-500 group-hover:text-neutral-400 space-y-2.5 border-t border-neutral-200 group-hover:border-slateborder pt-5 transition-colors">
-                        <li>• End-to-End Social Media Management</li>
-                        <li>• Content Pillar &amp; Editorial Planning</li>
-                        <li>• Digital Launch &amp; Performance Creative</li>
-                    </ul>
-                </div>
-            </div>
+    <!-- ========================
+         FINAL CTA
+         ======================== -->
+    <section class="final-cta" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-box reveal">
+          <span class="eyebrow" style="color: var(--amber-bright);">Audit Gratis Tanpa Komitmen</span>
+          <h2 id="cta-title">Siap buat website &amp; iklan bisnis Anda bekerja lebih maksimal?</h2>
+          <p>
+            Kirimkan nama perusahaan, link website (jika ada), atau akun media sosial Anda. Tim kami akan membalas dengan catatan perbaikan cepat dan opsi preview.
+          </p>
+          <div class="hero-cta-group">
+            <a
+              href="https://wa.me/6281944112002?text=Halo%20PT%20Saka%20Katalis%20Nusantara%20%2F%20Minima%20Production%2C%20saya%20ingin%20meminta%20audit%20web%20%26%20sosmed%20gratis%20untuk%20bisnis%20kami."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-amber btn-lg"
+            >
+              Chat WhatsApp (+62 819-4411-2002)
+            </a>
+            <a href="mailto:halo@sakakatalisnusantara.com" class="btn btn-ghost-dark btn-lg">
+              Kirim Brief via Email
+            </a>
+          </div>
         </div>
+      </div>
     </section>
+  </main>
 
-    <!-- 4. SHOWCASE PORTOFOLIO (FILTERABLE GALLERY) -->
-    <section id="portofolio" class="py-24 lg:py-32 bg-[#FAFAFA] border-b border-neutral-200">
-        <div class="max-w-7xl mx-auto px-6 lg:px-10">
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 reveal">
-                <div>
-                    <p class="text-xs font-bold uppercase tracking-widest text-amber-600 mb-3">Karya Terpilih</p>
-                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight text-obsidian">
-                        Showcase Portofolio.
-                    </h2>
-                </div>
+  <!-- ========================
+       FOOTER
+       ======================== -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong style="color: var(--obsidian);">PT Saka Katalis Nusantara</strong> &bull; Minima Production (Surabaya)
+        <div style="margin-top: 2px;">&copy; <span id="year">2026</span> Hak cipta dilindungi.</div>
+      </div>
+      <div class="footer-links">
+        <a href="#layanan">Layanan</a>
+        <a href="#portofolio">Portofolio</a>
+        <a href="#harga">Harga</a>
+        <a href="https://prosperascience.com" target="_blank" rel="noopener noreferrer">prosperascience.com</a>
+        <a href="https://www.linkedin.com/company/pt-saka-katalis-nusantara" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
 
-                <!-- Tab Filter -->
-                <div class="inline-flex items-center p-1.5 bg-white border border-neutral-200 rounded-full mt-6 md:mt-0 shadow-xs">
-                    <button data-filter="all" class="filter-btn px-5 py-2 text-xs font-semibold rounded-full bg-obsidian text-white transition-all">
-                        Semua
-                    </button>
-                    <button data-filter="video" class="filter-btn px-5 py-2 text-xs font-semibold rounded-full text-neutral-600 hover:text-obsidian transition-all">
-                        Video
-                    </button>
-                    <button data-filter="desain" class="filter-btn px-5 py-2 text-xs font-semibold rounded-full text-neutral-600 hover:text-obsidian transition-all">
-                        Desain
-                    </button>
-                </div>
-            </div>
+  <!-- Floating WhatsApp Pill -->
+  <a
+    class="wa-float"
+    href="https://wa.me/6281944112002?text=Halo%20PT%20Saka%20Katalis%20Nusantara%20%2F%20Minima%20Production%2C%20saya%20ingin%20konsultasi%20proyek%20digital."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Konsultasi WhatsApp PT Saka Katalis Nusantara"
+  >
+    <span class="pulse-dot" aria-hidden="true"></span>
+    <span class="label">Audit Gratis via WA</span>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+    </svg>
+  </a>
 
-            <!-- Gallery Grid -->
-            <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Item 1: Video -->
-                <article data-category="video" class="apple-card portfolio-item reveal group bg-white border border-neutral-200 rounded-2xl overflow-hidden">
-                    <div class="relative aspect-[16/10] bg-obsidian overflow-hidden flex items-center justify-center p-8">
-                        <div class="absolute inset-0 bg-gradient-to-tr from-obsidian via-charcoal to-neutral-800"></div>
-                        <div class="relative z-10 text-center">
-                            <span class="inline-block px-3 py-1 text-[10px] font-mono uppercase tracking-widest bg-amber-500/20 text-amber-400 border border-amber-500/40 rounded-full mb-3">Documentary Film</span>
-                            <p class="font-display text-white text-lg font-bold tracking-tight">Field Conservation &amp; Impact Series</p>
-                        </div>
-                    </div>
-                    <div class="p-6 sm:p-7">
-                        <div class="flex items-center justify-between text-xs text-neutral-500 mb-2">
-                            <span>Video Production</span>
-                            <span>2026</span>
-                        </div>
-                        <h3 class="font-display font-bold text-lg text-obsidian group-hover:text-amber-600 transition-colors">Dokumentasi Riset &amp; Lingkungan</h3>
-                        <p class="text-sm text-neutral-600 mt-2 leading-relaxed">Produksi dokumenter lapangan dan narasi visual program keberlanjutan untuk mitra lembaga non-profit.</p>
-                    </div>
-                </article>
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite">Email bisnis disalin ke clipboard</div>
 
-                <!-- Item 2: Desain -->
-                <article data-category="desain" class="apple-card portfolio-item reveal group bg-white border border-neutral-200 rounded-2xl overflow-hidden">
-                    <div class="relative aspect-[16/10] bg-charcoal overflow-hidden flex items-center justify-center p-8">
-                        <div class="absolute inset-0 bg-gradient-to-bl from-neutral-900 via-charcoal to-obsidian"></div>
-                        <div class="relative z-10 text-center">
-                            <span class="inline-block px-3 py-1 text-[10px] font-mono uppercase tracking-widest bg-white/10 text-white border border-white/20 rounded-full mb-3">Brand Identity</span>
-                            <p class="font-display text-white text-lg font-bold tracking-tight">Corporate Rebranding &amp; Deck</p>
-                        </div>
-                    </div>
-                    <div class="p-6 sm:p-7">
-                        <div class="flex items-center justify-between text-xs text-neutral-500 mb-2">
-                            <span>Branding &amp; Design</span>
-                            <span>2026</span>
-                        </div>
-                        <h3 class="font-display font-bold text-lg text-obsidian group-hover:text-amber-600 transition-colors">Identitas Visual Perusahaan B2B</h3>
-                        <p class="text-sm text-neutral-600 mt-2 leading-relaxed">Perancangan sistem identitas visual, profil perusahaan, dan standar presentasi eksekutif.</p>
-                    </div>
-                </article>
+  <script>
+    (function () {
+      const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-                <!-- Item 3: Video -->
-                <article data-category="video" class="apple-card portfolio-item reveal group bg-white border border-neutral-200 rounded-2xl overflow-hidden">
-                    <div class="relative aspect-[16/10] bg-obsidian overflow-hidden flex items-center justify-center p-8">
-                        <div class="absolute inset-0 bg-gradient-to-tr from-obsidian via-neutral-900 to-charcoal"></div>
-                        <div class="relative z-10 text-center">
-                            <span class="inline-block px-3 py-1 text-[10px] font-mono uppercase tracking-widest bg-amber-500/20 text-amber-400 border border-amber-500/40 rounded-full mb-3">Commercial Reels</span>
-                            <p class="font-display text-white text-lg font-bold tracking-tight">High-Retention Social Campaign</p>
-                        </div>
-                    </div>
-                    <div class="p-6 sm:p-7">
-                        <div class="flex items-center justify-between text-xs text-neutral-500 mb-2">
-                            <span>Video &amp; Campaign</span>
-                            <span>2026</span>
-                        </div>
-                        <h3 class="font-display font-bold text-lg text-obsidian group-hover:text-amber-600 transition-colors">Kampanye Video Digital Komersial</h3>
-                        <p class="text-sm text-neutral-600 mt-2 leading-relaxed">Seri produksi video pendek berorientasi retensi tinggi untuk peluncuran produk dan edukasi pasar.</p>
-                    </div>
-                </article>
+      // Tahun footer otomatis
+      const yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-                <!-- Item 4: Desain -->
-                <article data-category="desain" class="apple-card portfolio-item reveal group bg-white border border-neutral-200 rounded-2xl overflow-hidden">
-                    <div class="relative aspect-[16/10] bg-charcoal overflow-hidden flex items-center justify-center p-8">
-                        <div class="absolute inset-0 bg-gradient-to-tr from-obsidian via-charcoal to-neutral-800"></div>
-                        <div class="relative z-10 text-center">
-                            <span class="inline-block px-3 py-1 text-[10px] font-mono uppercase tracking-widest bg-white/10 text-white border border-white/20 rounded-full mb-3">Editorial System</span>
-                            <p class="font-display text-white text-lg font-bold tracking-tight">Social Media Visual Grid</p>
-                        </div>
-                    </div>
-                    <div class="p-6 sm:p-7">
-                        <div class="flex items-center justify-between text-xs text-neutral-500 mb-2">
-                            <span>Branding &amp; Design</span>
-                            <span>2026</span>
-                        </div>
-                        <h3 class="font-display font-bold text-lg text-obsidian group-hover:text-amber-600 transition-colors">Sistem Konten Editorial Instagram</h3>
-                        <p class="text-sm text-neutral-600 mt-2 leading-relaxed">Desain templat mikro-blog, infografis edukasi, dan tata letak feed konsisten untuk otoritas merek.</p>
-                    </div>
-                </article>
+      // Sticky navbar shadow on scroll
+      const navbar = document.getElementById('navbar');
+      const heroContent = document.getElementById('heroContent');
+      const heroBenzene = document.getElementById('heroBenzene');
 
-                <!-- Item 5: Video -->
-                <article data-category="video" class="apple-card portfolio-item reveal group bg-white border border-neutral-200 rounded-2xl overflow-hidden">
-                    <div class="relative aspect-[16/10] bg-obsidian overflow-hidden flex items-center justify-center p-8">
-                        <div class="absolute inset-0 bg-gradient-to-bl from-obsidian via-neutral-900 to-charcoal"></div>
-                        <div class="relative z-10 text-center">
-                            <span class="inline-block px-3 py-1 text-[10px] font-mono uppercase tracking-widest bg-amber-500/20 text-amber-400 border border-amber-500/40 rounded-full mb-3">Brand Story</span>
-                            <p class="font-display text-white text-lg font-bold tracking-tight">Executive &amp; Founder Profile</p>
-                        </div>
-                    </div>
-                    <div class="p-6 sm:p-7">
-                        <div class="flex items-center justify-between text-xs text-neutral-500 mb-2">
-                            <span>Video Production</span>
-                            <span>2026</span>
-                        </div>
-                        <h3 class="font-display font-bold text-lg text-obsidian group-hover:text-amber-600 transition-colors">Video Profil &amp; Wawancara Eksekutif</h3>
-                        <p class="text-sm text-neutral-600 mt-2 leading-relaxed">Pengambilan gambar multi-angle dengan pencahayaan studio untuk membangun personal branding pimpinan.</p>
-                    </div>
-                </article>
+      function onScroll() {
+        const y = window.scrollY || window.pageYOffset || 0;
+        if (navbar) navbar.classList.toggle('scrolled', y > 24);
 
-                <!-- Item 6: Desain -->
-                <article data-category="desain" class="apple-card portfolio-item reveal group bg-white border border-neutral-200 rounded-2xl overflow-hidden">
-                    <div class="relative aspect-[16/10] bg-charcoal overflow-hidden flex items-center justify-center p-8">
-                        <div class="absolute inset-0 bg-gradient-to-tr from-obsidian via-charcoal to-neutral-800"></div>
-                        <div class="relative z-10 text-center">
-                            <span class="inline-block px-3 py-1 text-[10px] font-mono uppercase tracking-widest bg-white/10 text-white border border-white/20 rounded-full mb-3">Web &amp; Digital</span>
-                            <p class="font-display text-white text-lg font-bold tracking-tight">Landing Page &amp; Digital Asset</p>
-                        </div>
-                    </div>
-                    <div class="p-6 sm:p-7">
-                        <div class="flex items-center justify-between text-xs text-neutral-500 mb-2">
-                            <span>Branding &amp; Design</span>
-                            <span>2026</span>
-                        </div>
-                        <h3 class="font-display font-bold text-lg text-obsidian group-hover:text-amber-600 transition-colors">Desain Antarmuka Kampanye Digital</h3>
-                        <p class="text-sm text-neutral-600 mt-2 leading-relaxed">Perancangan visual landing page dan materi promosi digital responsif untuk konversi program.</p>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
+        // Scroll-linked depth fade di hero
+        if (!reducedMotion && heroContent && heroBenzene) {
+          const clamped = Math.min(y, 520);
+          const progress = clamped / 520;
+          heroContent.style.transform = `translate3d(0, ${progress * 28}px, 0) scale(${1 - progress * 0.03})`;
+          heroContent.style.opacity = String(Math.max(0.18, 1 - progress * 0.92));
+          heroBenzene.style.transform = `translate3d(0, ${progress * 52}px, 0)`;
+        }
+      }
 
-    <!-- 5. TENTANG KAMI & KREDIBILITAS -->
-    <section id="tentang" class="py-24 lg:py-32 bg-obsidian text-white">
-        <div class="max-w-7xl mx-auto px-6 lg:px-10">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                <!-- Left Copy -->
-                <div class="lg:col-span-7 reveal">
-                    <p class="text-xs font-bold uppercase tracking-widest text-amber-400 mb-3">Tentang Perusahaan</p>
-                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight leading-tight mb-6">
-                        Mitra Strategis Transformasi Visual dari Surabaya untuk Indonesia.
-                    </h2>
-                    <p class="text-neutral-300 leading-relaxed mb-6 text-base sm:text-lg">
-                        <strong class="text-white">Saka Katalis Nusantara</strong> hadir sebagai entitas kreatif yang berfungsi layaknya katalis dalam reaksi bisnis: mempercepat penyampaian pesan merek Anda kepada audiens yang tepat tanpa kehilangan esensi utamanya.
-                    </p>
-                    <p class="text-neutral-400 text-sm sm:text-base leading-relaxed mb-8">
-                        Berbasis di Surabaya, Jawa Timur, tim multidisiplin kami menggabungkan ketajaman analisis komunikasi digital dengan eksekusi produksi lapangan yang gesit—mulai dari perusahaan rintisan, korporasi B2B, hingga organisasi non-profit.
-                    </p>
-                    <div class="flex flex-wrap items-center gap-4 text-xs font-mono text-neutral-400 border-t border-slateborder pt-6">
-                        <span>SURABAYA, JAWA TIMUR</span>
-                        <span>•</span>
-                        <span>TERDAFTAR RESMI (PT SAKA KATALIS NUSANTARA)</span>
-                    </div>
-                </div>
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
 
-                <!-- Right Metrics Grid dengan Animated Counter -->
-                <div class="lg:col-span-5 reveal reveal-delay-2">
-                    <div class="grid grid-cols-2 gap-4 sm:gap-6">
-                        <div class="apple-card bg-charcoal border border-slateborder p-6 sm:p-8 rounded-2xl">
-                            <div class="counter font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-amber-400" data-target="120" data-suffix="+">
-                                0+
-                            </div>
-                            <p class="mt-2 text-xs sm:text-sm font-medium text-neutral-300">
-                                Proyek Kreatif &amp; Produksi Selesai
-                            </p>
-                        </div>
-
-                        <div class="apple-card bg-charcoal border border-slateborder p-6 sm:p-8 rounded-2xl">
-                            <div class="counter font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-white" data-target="45" data-suffix="+">
-                                0+
-                            </div>
-                            <p class="mt-2 text-xs sm:text-sm font-medium text-neutral-300">
-                                Klien Brand &amp; Institusi Terpercaya
-                            </p>
-                        </div>
-
-                        <div class="apple-card bg-charcoal border border-slateborder p-6 sm:p-8 rounded-2xl">
-                            <div class="counter font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-white" data-target="98" data-suffix="%">
-                                0%
-                            </div>
-                            <p class="mt-2 text-xs sm:text-sm font-medium text-neutral-300">
-                                Tingkat Kepuasan &amp; Retensi Klien
-                            </p>
-                        </div>
-
-                        <div class="apple-card bg-charcoal border border-slateborder p-6 sm:p-8 rounded-2xl">
-                            <div class="counter font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-amber-400" data-target="10" data-suffix="M+">
-                                0M+
-                            </div>
-                            <p class="mt-2 text-xs sm:text-sm font-medium text-neutral-300">
-                                Total Tayangan Organik Kampanye
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 6. FOOTER & KONTAK -->
-    <footer id="kontak" class="bg-white border-t border-neutral-200 pt-20 pb-12">
-        <div class="max-w-7xl mx-auto px-6 lg:px-10">
-            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-8 pb-16 border-b border-neutral-200">
-                <div class="max-w-xl">
-                    <!-- Brand Logo + Nama Perusahaan (Tanpa PT) -->
-                    <a href="#" class="inline-flex items-center gap-3.5 mb-5">
-                        <img src="logo.png" alt="Logo Saka Katalis Nusantara" onerror="this.style.display='none'" class="h-11 w-auto object-contain shrink-0">
-                        <span class="font-display font-extrabold text-base sm:text-lg tracking-tight text-obsidian whitespace-nowrap">SAKA KATALIS NUSANTARA</span>
-                    </a>
-                    <p class="text-neutral-600 text-sm sm:text-base leading-relaxed">
-                        Siap mendiskusikan kebutuhan produksi video, desain identitas merek, atau pengelolaan kampanye digital perusahaan Anda? Hubungi tim kami sekarang.
-                    </p>
-                </div>
-
-                <div class="flex flex-col sm:flex-row gap-4 w-full lg:w-auto">
-                    <a href="https://wa.me/6281944112002?text=Halo%20Saka%20Katalis%20Nusantara,%20saya%20ingin%20menjadwalkan%20diskusi%20proyek." 
-                       target="_blank" 
-                       rel="noopener noreferrer"
-                       class="magnetic-btn inline-flex justify-center items-center gap-2.5 bg-obsidian text-white font-semibold text-sm px-7 py-4 rounded-full hover:bg-amber-600">
-                        <span>Chat WhatsApp Sekarang</span>
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-                    </a>
-                    <a href="mailto:halo@sakakatalis.co.id" 
-                       class="magnetic-btn inline-flex justify-center items-center gap-2 bg-white text-obsidian border border-neutral-300 font-semibold text-sm px-7 py-4 rounded-full hover:border-obsidian">
-                        <span>Kirim Email</span>
-                    </a>
-                </div>
-            </div>
-
-            <!-- Info Kontak & Copyright -->
-            <div class="pt-8 flex flex-col md:flex-row items-start md:items-center justify-between text-xs text-neutral-500 gap-4">
-                <div class="flex flex-wrap items-center gap-x-6 gap-y-2">
-                    <a href="https://wa.me/6281944112002" target="_blank" rel="noopener noreferrer" class="font-medium text-obsidian hover:text-amber-600">+62 819-4411-2002</a>
-                    <span>•</span>
-                    <a href="mailto:halo@sakakatalis.co.id" class="font-medium text-obsidian hover:text-amber-600">halo@sakakatalis.co.id</a>
-                    <span>•</span>
-                    <span>Surabaya, Jawa Timur</span>
-                </div>
-                <p>&copy; <span id="current-year">2026</span> PT Saka Katalis Nusantara. Hak Cipta Dilindungi Undang-Undang.</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- INTERACTIVE JAVASCRIPT (APPLE-STYLE MOTION ENGINE) -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            // 1. Update Tahun Hak Cipta Otomatis
-            const yearEl = document.getElementById('current-year');
-            if (yearEl) {
-                yearEl.textContent = new Date().getFullYear();
-            }
-
-            // 2. Toggle Mobile Navigation Menu
-            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-            const mobileMenu = document.getElementById('mobile-menu');
-            const iconOpen = document.getElementById('icon-open');
-            const iconClose = document.getElementById('icon-close');
-            const mobileLinks = document.querySelectorAll('.mobile-link');
-
-            function toggleMenu() {
-                const isHidden = mobileMenu.classList.contains('hidden');
-                if (isHidden) {
-                    mobileMenu.classList.remove('hidden');
-                    iconOpen.classList.add('hidden');
-                    iconClose.classList.remove('hidden');
-                } else {
-                    mobileMenu.classList.add('hidden');
-                    iconOpen.classList.remove('hidden');
-                    iconClose.classList.add('hidden');
-                }
-            }
-
-            if (mobileMenuBtn) {
-                mobileMenuBtn.addEventListener('click', toggleMenu);
-            }
-
-            mobileLinks.forEach(link => {
-                link.addEventListener('click', () => {
-                    if (!mobileMenu.classList.contains('hidden')) {
-                        toggleMenu();
-                    }
-                });
-            });
-
-            // 3. Apple-Style Word-by-Word Masked Headline Reveal
-            const heroHeadline = document.getElementById('hero-headline');
-            if (heroHeadline) {
-                const processNodes = (node) => {
-                    if (node.nodeType === Node.TEXT_NODE) {
-                        const words = node.textContent.split(/(\s+)/);
-                        const frag = document.createDocumentFragment();
-                        words.forEach(part => {
-                            if (part.trim().length > 0) {
-                                const mask = document.createElement('span');
-                                mask.className = 'word-mask';
-                                const inner = document.createElement('span');
-                                inner.className = 'word-inner';
-                                inner.textContent = part;
-                                mask.appendChild(inner);
-                                frag.appendChild(mask);
-                            } else {
-                                frag.appendChild(document.createTextNode(part));
-                            }
-                        });
-                        node.parentNode.replaceChild(frag, node);
-                    } else if (node.nodeType === Node.ELEMENT_NODE) {
-                        const mask = document.createElement('span');
-                        mask.className = 'word-mask';
-                        const inner = document.createElement('span');
-                        inner.className = 'word-inner';
-                        inner.appendChild(node.cloneNode(true));
-                        mask.appendChild(inner);
-                        node.parentNode.replaceChild(mask, node);
-                    }
-                };
-
-                Array.from(heroHeadline.childNodes).forEach(processNodes);
-
-                const wordInners = heroHeadline.querySelectorAll('.word-inner');
-                wordInners.forEach((word, index) => {
-                    setTimeout(() => {
-                        word.classList.add('revealed');
-                    }, 100 + index * 60);
-                });
-            }
-
-            // 4. Scroll-Linked Parallax & Hero Depth Scrubbing
-            const benzeneLayer = document.getElementById('benzene-layer');
-            const heroSection = document.getElementById('hero-section');
-            const heroContent = document.getElementById('hero-content');
-            const scrollProgress = document.getElementById('scroll-progress');
-            const navbar = document.getElementById('navbar');
-
-            let ticking = false;
-            function updateScrollMotion() {
-                const scrollY = window.scrollY;
-                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-
-                if (scrollProgress && docHeight > 0) {
-                    const progress = Math.min(100, Math.max(0, (scrollY / docHeight) * 100));
-                    scrollProgress.style.width = `${progress}%`;
-                }
-
-                if (navbar) {
-                    if (scrollY > 24) {
-                        navbar.classList.add('shadow-sm', 'bg-white/95');
-                    } else {
-                        navbar.classList.remove('shadow-sm', 'bg-white/95');
-                    }
-                }
-
-                if (heroSection && benzeneLayer && heroContent) {
-                    const heroHeight = heroSection.offsetHeight;
-                    if (scrollY <= heroHeight * 1.2) {
-                        const ratio = Math.min(1, scrollY / heroHeight);
-                        benzeneLayer.style.transform = `translate3d(0, ${scrollY * 0.25}px, 0) scale(${1 + ratio * 0.04})`;
-                        heroContent.style.transform = `translate3d(0, ${scrollY * 0.12}px, 0) scale(${1 - ratio * 0.03})`;
-                        heroContent.style.opacity = `${Math.max(0.2, 1 - ratio * 1.1)}`;
-                    }
-                }
-
-                ticking = false;
-            }
-
-            window.addEventListener('scroll', () => {
-                if (!ticking) {
-                    window.requestAnimationFrame(updateScrollMotion);
-                    ticking = true;
-                }
-            }, { passive: true });
-            updateScrollMotion();
-
-            // 5. Apple-Style 3D Subtle Card Tilt & Magnetic Buttons
-            if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-                document.querySelectorAll('.apple-card').forEach(card => {
-                    card.addEventListener('mousemove', (e) => {
-                        const rect = card.getBoundingClientRect();
-                        const x = (e.clientX - rect.left) / rect.width - 0.5;
-                        const y = (e.clientY - rect.top) / rect.height - 0.5;
-                        card.style.transform = `perspective(1000px) rotateX(${(-y * 4).toFixed(2)}deg) rotateY(${(x * 4).toFixed(2)}deg) translateY(-6px)`;
-                    });
-
-                    card.addEventListener('mouseleave', () => {
-                        card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0px)';
-                    });
-                });
-
-                document.querySelectorAll('.magnetic-btn').forEach(btn => {
-                    btn.addEventListener('mousemove', (e) => {
-                        const rect = btn.getBoundingClientRect();
-                        const x = (e.clientX - rect.left - rect.width / 2) * 0.16;
-                        const y = (e.clientY - rect.top - rect.height / 2) * 0.16;
-                        btn.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0)`;
-                    });
-
-                    btn.addEventListener('mouseleave', () => {
-                        btn.style.transform = 'translate3d(0, 0, 0)';
-                    });
-                });
-            }
-
-            // 6. Portfolio Filter Functionality
-            const filterButtons = document.querySelectorAll('.filter-btn');
-            const portfolioItems = document.querySelectorAll('.portfolio-item');
-
-            filterButtons.forEach(button => {
-                button.addEventListener('click', () => {
-                    filterButtons.forEach(btn => {
-                        btn.classList.remove('bg-obsidian', 'text-white');
-                        btn.classList.add('text-neutral-600');
-                    });
-
-                    button.classList.remove('text-neutral-600');
-                    button.classList.add('bg-obsidian', 'text-white');
-
-                    const filterValue = button.getAttribute('data-filter');
-
-                    portfolioItems.forEach(item => {
-                        const category = item.getAttribute('data-category');
-                        if (filterValue === 'all' || filterValue === category) {
-                            item.style.display = 'block';
-                            setTimeout(() => {
-                                item.style.opacity = '1';
-                                item.style.transform = 'scale(1)';
-                            }, 20);
-                        } else {
-                            item.style.opacity = '0';
-                            item.style.transform = 'scale(0.95)';
-                            setTimeout(() => {
-                                item.style.display = 'none';
-                            }, 280);
-                        }
-                    });
-                });
-            });
-
-            // 7. Smooth Scroll Reveal & Animated Metric Counters
-            const revealElements = document.querySelectorAll('.reveal');
-            const revealObserver = new IntersectionObserver((entries, observer) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('active');
-                        observer.unobserve(entry.target);
-                    }
-                });
-            }, {
-                root: null,
-                threshold: 0.1,
-                rootMargin: '0px 0px -30px 0px'
-            });
-
-            revealElements.forEach(el => revealObserver.observe(el));
-
-            const counters = document.querySelectorAll('.counter');
-            const counterObserver = new IntersectionObserver((entries, observer) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        const el = entry.target;
-                        const target = parseInt(el.getAttribute('data-target'), 10);
-                        const suffix = el.getAttribute('data-suffix') || '';
-                        const duration = 1600;
-                        const startTime = performance.now();
-
-                        const animateCount = (now) => {
-                            const elapsed = now - startTime;
-                            const progress = Math.min(elapsed / duration, 1);
-                            const easeOut = progress === 1 ? 1 : 1 - Math.pow(2, -10 * progress);
-                            const current = Math.round(easeOut * target);
-                            el.textContent = `${current}${suffix}`;
-
-                            if (progress < 1) {
-                                requestAnimationFrame(animateCount);
-                            }
-                        };
-
-                        requestAnimationFrame(animateCount);
-                        observer.unobserve(el);
-                    }
-                });
-            }, { threshold: 0.3 });
-
-            counters.forEach(counter => counterObserver.observe(counter));
+      // Mobile menu toggle
+      const mobileToggle = document.getElementById('mobileToggle');
+      const mobileMenu = document.getElementById('mobileMenu');
+      if (mobileToggle && mobileMenu) {
+        mobileToggle.addEventListener('click', function () {
+          const isOpen = mobileMenu.classList.toggle('open');
+          mobileToggle.setAttribute('aria-expanded', String(isOpen));
         });
-    </script>
+        mobileMenu.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileMenu.classList.remove('open');
+            mobileToggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Fade-up reveal via IntersectionObserver
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && !reducedMotion) {
+        const observer = new IntersectionObserver(
+          function (entries, obs) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+        );
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('visible'); });
+      }
+
+      // Elevasi 3D tilt halus pada kartu layanan & portofolio
+      if (!reducedMotion) {
+        const tiltCards = document.querySelectorAll('.tilt-card');
+        tiltCards.forEach(function (card) {
+          card.addEventListener('mousemove', function (e) {
+            const rect = card.getBoundingClientRect();
+            const x = (e.clientX - rect.left) / rect.width;
+            const y = (e.clientY - rect.top) / rect.height;
+            const rotateX = (0.5 - y) * 5.5;
+            const rotateY = (x - 0.5) * 5.5;
+            card.style.transform = `perspective(900px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-3px)`;
+          });
+          card.addEventListener('mouseleave', function () {
+            card.style.transform = '';
+          });
+        });
+      }
+
+      // Tab filter portofolio interaktif
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const portfolioCards = document.querySelectorAll('.portfolio-card');
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const filter = btn.getAttribute('data-filter');
+          filterBtns.forEach(function (b) {
+            const active = b === btn;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-selected', String(active));
+          });
+          portfolioCards.forEach(function (card) {
+            const cat = card.getAttribute('data-category');
+            const show = filter === 'all' || cat === filter;
+            card.classList.toggle('is-hidden', !show);
+            if (show) card.classList.add('visible');
+          });
+        });
+      });
+
+      // Salin email bisnis + toast
+      const copyEmailBtn = document.getElementById('copyEmailBtn');
+      const businessEmail = document.getElementById('businessEmail');
+      const toast = document.getElementById('toast');
+      let toastTimer;
+
+      function showToast(msg) {
+        if (!toast) return;
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.remove('show');
+        }, 2400);
+      }
+
+      if (copyEmailBtn && businessEmail) {
+        copyEmailBtn.addEventListener('click', function () {
+          const email = businessEmail.textContent.trim();
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).then(function () {
+              showToast('Email disalin: ' + email);
+            }).catch(function () {
+              showToast('Gagal menyalin otomatis, silakan salin manual.');
+            });
+          } else {
+            const temp = document.createElement('input');
+            temp.value = email;
+            document.body.appendChild(temp);
+            temp.select();
+            try {
+              document.execCommand('copy');
+              showToast('Email disalin: ' + email);
+            } catch (err) {
+              showToast('Silakan salin email secara manual.');
+            }
+            document.body.removeChild(temp);
+          }
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
